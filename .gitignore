@@ -1,0 +1,9 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+~$*.docx
+
+# Evidence drafts
+Evidence/_drafts/
